@@ -113,9 +113,10 @@ function HeaderContent({ pathname, overHero }) {
 
                 {/* ===== Desktop: barra flotante ===== */}
                 <div
-                    className={`absolute inset-x-8 mx-auto hidden max-w-6xl items-center rounded-2xl border pl-8 pr-3 backdrop-blur-md transition-all duration-350 lg:flex ${deskBar}`}
+                    className={`absolute inset-x-8 mx-auto hidden max-w-6xl items-center rounded-2xl border pl-4 pr-3 backdrop-blur-md transition-all duration-350 lg:flex ${deskBar}`}
                 >
-                    <Link to="/" aria-label="Lo Nuestro, ir al inicio" className="titles text-xl font-bold tracking-wide">
+                    <Link to="/" aria-label="Lo Nuestro, ir al inicio" className="titles flex items-center gap-2.5 text-xl font-bold tracking-wide">
+                        <img src={logo} alt="" width="32" height="32" className="size-8 rounded-[4px] shadow-sm" />
                         Lo nuestro
                     </Link>
 

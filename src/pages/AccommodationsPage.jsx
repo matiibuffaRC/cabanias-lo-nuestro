@@ -96,7 +96,10 @@ function AccommodationContent({ data }) {
             {/* Todo lo que sigue se desliza por encima del carrusel */}
             <div className="relative z-10 -mt-8 flex w-full flex-col items-center rounded-t-4xl bg-surface shadow-[0_-14px_30px_-14px_rgba(0,0,0,0.3)]">
                 <header className="flex w-full flex-col items-center px-5 pb-4 pt-11 text-center fade-down">
-                    <h1 className="titles text-3xl font-bold leading-tight text-primary md:text-5xl">
+                    <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent-ink">
+                        {data.slug === "complejo" ? "Lo Nuestro · Mina Clavero" : "Alojamiento en Mina Clavero"}
+                    </p>
+                    <h1 className="titles mt-2 text-3xl font-bold leading-tight text-primary md:text-5xl">
                         {data.title}
                     </h1>
                     <span aria-hidden="true" className="my-4 block h-0.75 w-14 rounded-full bg-primary/35" />

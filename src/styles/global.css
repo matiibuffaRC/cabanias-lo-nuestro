@@ -10,6 +10,8 @@
     --color-surface-alt: #F7F8F5;
     --color-sand: #E0A526;
     --color-accent: #C97B3D;
+    /* Acento para texto chico (etiquetas): más oscuro para pasar contraste AA sobre el fondo claro */
+    --color-accent-ink: #9A5A26;
     /* Gris de texto: un poco más oscuro que #757575 para pasar contraste AA sobre el fondo */
     --color-muted: #636663;
 
@@ -56,6 +58,12 @@ body {
     outline: 2px solid var(--color-primary);
     outline-offset: 3px;
     border-radius: 6px;
+}
+/* Títulos y contenedores que reciben el foco por código al cambiar de página (tabindex="-1"):
+   el lector de pantalla los anuncia igual, pero no se dibuja un recuadro alrededor. */
+[tabindex="-1"]:focus,
+[tabindex="-1"]:focus-visible {
+    outline: none;
 }
 .focus-light:focus-visible,
 .focus-light :focus-visible {

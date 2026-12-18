@@ -25,6 +25,19 @@ function AccommodationCard({ section, index }) {
                 <span aria-hidden="true" className="mb-3 mt-2.5 block h-0.75 w-12 rounded-full bg-white/60" />
                 <p className="text-base leading-relaxed text-white/90 md:text-lg">{section.description}</p>
 
+                {section.tags?.length > 0 && (
+                    <ul aria-label="Destacados" className="mt-4 flex flex-wrap gap-2">
+                        {section.tags.map((tag) => (
+                            <li
+                                key={tag}
+                                className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-semibold text-white sm:text-sm"
+                            >
+                                {tag}
+                            </li>
+                        ))}
+                    </ul>
+                )}
+
                 <Link
                     to={`/alojamiento/${section.route}`}
                     className="focus-light group/btn relative mt-5 inline-flex w-fit items-center gap-2 overflow-hidden rounded-full bg-white px-5 py-2.5 font-bold text-primary shadow-md transition-shadow duration-300 hover:shadow-lg"

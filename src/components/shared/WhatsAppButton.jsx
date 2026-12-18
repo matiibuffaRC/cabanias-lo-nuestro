@@ -18,6 +18,13 @@ const WHATSAPP_OPTIONS = [
         variant: "primary",
         delay: "0.22s",
     },
+    {
+        href: getWhatsAppUrl("Hola, quisiera hacer una consulta sobre Lo Nuestro"),
+        title: "Otra consulta",
+        subtitle: "Escribinos lo que necesites",
+        variant: "neutral",
+        delay: "0.32s",
+    },
 ];
 
 const BUBBLE_STORAGE_KEY = "wa-bubble-dismissed";
@@ -146,7 +153,7 @@ function WhatsAppFloatingButton({
                 onClick={handleClickWhatsapp}
                 aria-expanded={openMenuWhatsapp}
                 aria-label={openMenuWhatsapp ? "Cerrar opciones de WhatsApp" : "Abrir opciones de WhatsApp"}
-                className={`whatsapp-btn ${!hasInteracted ? "whatsapp-pulse" : ""} bg-[#2DB742] h-13 w-13 z-70 flex items-center justify-center rounded-full relative cursor-pointer shadow-lg hover:scale-105 active:scale-95 transition-transform duration-200`}
+                className={`whatsapp-btn ${!hasInteracted ? "whatsapp-pulse" : ""} bg-[#2DB742] h-14 w-14 z-70 flex items-center justify-center rounded-full relative cursor-pointer ring-4 ring-white/70`}
             >
                 <img src={WhatsAppIcon} alt="" className={`w-8 h-8 invert transition-all duration-300 absolute ${openMenuWhatsapp ? "rotate-180 opacity-0" : "rotate-0 opacity-100"}`} />
                 <img src={crossIcon} alt="" className={`w-8 h-8 invert transition-all duration-300 absolute ${openMenuWhatsapp ? "rotate-0 opacity-100" : "-rotate-180 opacity-0"}`} />
@@ -166,7 +173,7 @@ function WhatsAppFloatingButton({
                     <div className="flex flex-col text-white flex-1 min-w-0">
                         <p className="font-bold text-lg leading-tight">¡Hablemos!</p>
                         <p className="text-xs text-white/80 leading-tight">
-                            Normalmente respondemos rápido
+                            Elegí un tema y te llega el mensaje listo
                         </p>
                     </div>
 
